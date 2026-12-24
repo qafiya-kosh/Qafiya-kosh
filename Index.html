@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="क़ाफ़िया कोश — हिंदी, उर्दू और Roman में काफ़िया, रदीफ़ और तुकांत शब्दकोश।">
+<title>क़ाफ़िया कोश — हिंदी–उर्दू साहित्यिक शब्दकोश</title>
+<style>
+:root{--bg:#f7f4ed;--paper:#fffefa;--ink:#27251f;--muted:#777166;--line:#e8e1d5;--wine:#783e35;--wine2:#9b5a49;--gold:#c49b5b;--green:#536d59;--shadow:0 12px 34px #3425160b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Noto Serif Devanagari","Noto Nastaliq Urdu",serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:24px;color:var(--wine);font-weight:bold}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:2.5px;color:var(--muted);margin-top:3px}
+nav{display:flex;gap:7px;flex-wrap:wrap}nav button,.ghost{background:transparent;border:1px solid transparent;color:var(--muted);padding:9px 12px;border-radius:8px;font:13px Arial,sans-serif}nav button.active,nav button:hover{background:#f3ece2;color:var(--wine);border-color:var(--line)}
+main{max-width:1180px;margin:auto;padding:34px 22px 70px}.view{display:none}.view.active{display:block}
+.hero{text-align:center;padding:24px 0 28px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--wine2)}h1{font-size:clamp(34px,5vw,56px);font-weight:500;margin:10px 0 8px}.hero p{color:var(--muted);margin:0;font-size:16px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.searchline{display:flex;gap:9px}.searchline input{flex:1;min-width:0;padding:15px;border:1px solid var(--line);border-radius:10px;background:white;font-size:18px;outline-color:var(--gold)}
+.primary{background:var(--wine);border:0;color:white;border-radius:9px;padding:12px 19px}.primary:hover{background:#603128}.secondary{background:#f2ece3;border:1px solid var(--line);color:var(--wine);border-radius:9px;padding:10px 14px}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:15px}.tabs{display:flex;gap:4px;background:#f1ece3;padding:4px;border-radius:9px;flex-wrap:wrap}.tabs button{border:0;background:transparent;padding:8px 11px;border-radius:7px;color:var(--muted);font:12px Arial}.tabs button.active{background:white;color:var(--wine);box-shadow:0 1px 4px #0001}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.filters select,.field input,.field select,.field textarea{border:1px solid var(--line);background:white;border-radius:8px;padding:10px;color:var(--ink);min-width:0}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:28px 1px 13px}h2{font-size:22px;font-weight:500;margin:0}.muted{color:var(--muted);font:12px Arial,sans-serif}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.word{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px;min-height:160px}.word .dev{font-size:25px;color:var(--wine);padding-right:48px}.word .roman{font:13px Arial,sans-serif;color:var(--muted);margin:5px 0}.word .urdu{font-size:24px;direction:rtl;text-align:left;color:#38332c}.meaning{font-size:13px;color:#5d584f;margin-top:7px}.meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}.tag{font:10px Arial,sans-serif;background:#edf0e9;color:var(--green);padding:5px 7px;border-radius:5px}.mini{position:absolute;right:10px;top:10px;border:0;background:transparent;color:var(--muted);padding:6px}.empty{grid-column:1/-1;text-align:center;padding:35px;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
+.featuregrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}.feature{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:17px}.feature strong{display:block;color:var(--wine);font-size:19px;margin-bottom:5px}.feature span{color:var(--muted);font-size:13px}
+.adminlayout{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}.field{display:flex;flex-direction:column;gap:6px;margin:11px 0}.field label{font:12px Arial,sans-serif;color:var(--muted)}.field input,.field select,.field textarea{width:100%}.field textarea{min-height:75px;resize:vertical}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font:11px Arial,sans-serif}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:15px}.stat{background:#f5f0e8;border-radius:10px;padding:13px}.stat b{display:block;font-size:22px;color:var(--wine)}.stat span{font:11px Arial,sans-serif;color:var(--muted)}
+.notice{background:#f5f0e7;border-left:3px solid var(--gold);padding:13px 15px;border-radius:5px;color:#665d50;font-size:13px;line-height:1.6;margin-top:18px}
+footer{text-align:center;padding:24px;border-top:1px solid var(--line);color:var(--muted);font:11px Arial,sans-serif}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#28251f;color:white;padding:11px 17px;border-radius:9px;font:13px Arial;display:none;z-index:20}
+@media(max-width:760px){.top{align-items:flex-start;flex-direction:column;gap:9px}nav{width:100%}nav button{padding:8px}.adminlayout{grid-template-columns:1fr}.featuregrid{grid-template-columns:1fr 1fr}.searchline{flex-direction:column}.searchline .primary{padding:14px}.formgrid{grid-template-columns:1fr}}
+@media(max-width:420px){main{padding:22px 14px 55px}.featuregrid{grid-template-columns:1fr 1fr}.brand{font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="top">
+<div class="brand">क़ाफ़िया कोश<small>HINDI · URDU · ROMAN</small></div>
+<nav>
+<button class="active" data-view="home">शब्दकोश</button><button data-view="tools">शायरी के औज़ार</button><button data-view="saved">पसंदीदा</button><button data-view="admin">एडमिन पैनल</button><button data-view="about">परिचय</button>
+</nav></div></header>
+<main>
+<section class="view active" id="home">
+<div class="hero"><div class="eyebrow">अल्फ़ाज़ से आवाज़ तक</div><h1>हर लफ़्ज़ का हमक़ाफ़िया</h1><p>ग़ज़ल, नज़्म और कविता के लिए तीन लिपियों में शब्दों की तलाश।</p></div>
+<div class="panel">
+<div class="searchline"><input id="q" placeholder="शब्द लिखें — मोहब्बत / mohabbat / محبت" autocomplete="off"><button class="primary" id="go">काफ़िया खोजें</button></div>
+<div class="toolbar"><div class="tabs" id="scriptTabs"><button class="active" data-script="all">तीनों लिपियाँ</button><button data-script="dev">देवनागरी</button><button data-script="roman">Roman</button><button data-script="urdu">اردو</button></div><span class="muted">शब्द, अर्थ या रोमन वर्तनी से खोजें</span></div>
+<div class="filters"><select id="kind"><option value="all">सभी प्रकार</option><option>काफ़िया</option><option>रदीफ़</option><option>सामान्य</option></select><select id="lang"><option value="all">सभी भाषाएँ</option><option>हिंदी</option><option>उर्दू</option><option>अरबी</option><option>फ़ारसी</option><option>हिंदुस्तानी</option></select><select id="sort"><option value="relevance">प्रासंगिक क्रम</option><option value="az">देवनागरी अ–ह</option></select></div>
+</div>
+<div class="sectionhead"><h2 id="heading">लोकप्रिय शब्द</h2><span class="muted" id="total"></span></div><div class="cards" id="wordCards"></div>
+<div class="featuregrid"><div class="feature"><strong>काफ़िया</strong><span>मिलती-जुलती आवाज़ वाले शब्द</span></div><div class="feature"><strong>रदीफ़</strong><span>ग़ज़ल में बार-बार लौटने वाला शब्द/वाक्यांश</span></div><div class="feature"><strong>बहर</strong><span>शेर का छंदात्मक साँचा</span></div><div class="feature"><strong>वज़्न</strong><span>मात्रिक/अरूज़ी तौल की जाँच</span></div></div>
+<div class="notice">यह संस्करण नमूना शब्द-संग्रह के साथ काम करता है। काफ़िया का सही निर्धारण केवल लिखावट से नहीं, उच्चारण और ध्वनि से होता है। उन्नत अरूज़ी मिलान के लिए सत्यापित उच्चारण और विशेषज्ञ समीक्षा वाला बड़ा डेटाबेस आवश्यक होगा।</div>
+</section>
+
+<section class="view" id="tools">
+<div class="sectionhead"><h2>शायरी के औज़ार</h2><span class="muted">लेखन में मदद के लिए</span></div>
+<div class="adminlayout">
+<div class="panel"><h2>रदीफ़ और काफ़िया नोटबुक</h2><div class="field"><label>अपना रदीफ़ लिखें</label><input id="radif" placeholder="जैसे: नहीं होता"></div><div class="field"><label>काफ़िया का आधार शब्द</label><input id="base" placeholder="जैसे: ख़याल"></div><div class="field"><label>शेर / मिसरा (वैकल्पिक)</label><textarea id="couplet" placeholder="अपना मिसरा यहाँ लिखें…"></textarea></div><button class="primary" id="makeNote">नोटबुक में सहेजें</button><div id="noteList" class="muted" style="margin-top:15px"></div></div>
+<div class="panel"><h2>बहर और वज़्न</h2><p style="color:var(--muted);line-height:1.7;font-size:14px">इस प्रारंभिक संस्करण में बहर/वज़्न के लिए अध्ययन नोट्स उपलब्ध हैं। सही अरूज़ी स्कैनिंग हेतु शब्दों के वास्तविक उच्चारण, दीर्घ–लघु ध्वनियों और उर्दू अरूज़ के नियमों का इंजन जोड़ा जाना होगा।</p><div class="notice"><b>अगला तकनीकी चरण</b><br>अरूज़ी पैटर्न लाइब्रेरी, मिसरा स्कैनर, उच्चारण शब्दकोश और विशेषज्ञ-सत्यापित परिणाम।</div></div>
+</div>
+</section>
+
+<section class="view" id="saved">
+<div class="sectionhead"><h2>आपके पसंदीदा शब्द</h2><span class="muted">इस ब्राउज़र में सुरक्षित</span></div><div class="cards" id="savedCards"></div>
+</section>
+
+<section class="view" id="admin">
+<div class="sectionhead"><h2>शब्दकोश प्रबंधन</h2><span class="muted">स्थानीय एडमिन डेमो</span></div>
+<div class="statrow"><div class="stat"><b id="statWords">0</b><span>कुल शब्द</span></div><div class="stat"><b id="statFav">0</b><span>पसंदीदा</span></div><div class="stat"><b>3</b><span>लिपियाँ</span></div></div>
+<div class="adminlayout">
+<div class="panel"><h2 id="formTitle">नया शब्द जोड़ें</h2><input type="hidden" id="editId">
+<div class="formgrid">
+<div class="field"><label>देवनागरी शब्द *</label><input id="wd" placeholder="मोहब्बत"></div>
+<div class="field"><label>Roman वर्तनी *</label><input id="wr" placeholder="mohabbat"></div>
+<div class="field"><label>उर्दू لفظ *</label><input id="wu" dir="rtl" placeholder="محبت"></div>
+<div class="field"><label>भाषा</label><select id="wl"><option>उर्दू</option><option>हिंदी</option><option>अरबी</option><option>फ़ारसी</option><option>हिंदुस्तानी</option></select></div>
+<div class="field"><label>शब्द का प्रकार</label><select id="wk"><option>काफ़िया</option><option>रदीफ़</option><option>सामान्य</option></select></div>
+<div class="field"><label>तुकांत समूह / ध्वनि</label><input id="we" placeholder="जैसे: ाबत"></div>
+</div>
+<div class="field"><label>अर्थ / व्याख्या</label><textarea id="wm" placeholder="शब्द का अर्थ"></textarea></div>
+<div class="actions"><button class="primary" id="saveWord">शब्द सहेजें</button><button class="secondary" id="resetForm">फ़ॉर्म साफ़ करें</button></div>
+<div class="notice">यह एडमिन पैनल अभी इसी ब्राउज़र के स्थानीय संग्रह में बदलाव सहेजता है। सार्वजनिक वेबसाइट के लिए सुरक्षित लॉगिन और सर्वर डेटाबेस अलग से जोड़ना होगा।</div>
+</div>
+<div class="panel"><h2>डेटा प्रबंधन</h2><p style="font-size:13px;color:var(--muted);line-height:1.6">शब्द-संग्रह का बैकअप लें या JSON फ़ाइल से शब्द आयात करें।</p><div class="actions"><button class="secondary" id="export">JSON निर्यात</button><label class="secondary" style="cursor:pointer">JSON आयात <input type="file" id="importFile" accept=".json,application/json" hidden></label><button class="secondary" id="resetData">नमूना डेटा रीसेट</button></div><div class="sectionhead"><h2 style="font-size:18px">शब्द सूची</h2><span class="muted" id="adminCount"></span></div><div class="tablewrap"><table><thead><tr><th>शब्द</th><th>Roman</th><th>कार्रवाई</th></tr></thead><tbody id="adminRows"></tbody></table></div></div>
+</div>
+</section>
+
+<section class="view" id="about">
+<div class="panel"><div class="eyebrow">परियोजना परिचय</div><h1 style="font-size:36px">क़ाफ़िया कोश</h1><p style="line-height:1.9;color:var(--muted)">हिंदी, उर्दू और रोमन लिपि में काफ़िया, तुकांत और शायरी से जुड़े शब्दों का एक साझा डिजिटल संदर्भ। यह मंच शायरों, गीतकारों, विद्यार्थियों और भाषा-प्रेमियों के लिए बनाया जा रहा है।</p><h2>वास्तविक सार्वजनिक संस्करण के लिए आवश्यक</h2><ul style="line-height:2;color:var(--muted)"><li>केंद्रीय डेटाबेस और API (जैसे PostgreSQL)</li><li>सुरक्षित एडमिन लॉगिन, भूमिका और अनुमति प्रबंधन</li><li>हज़ारों शब्दों का स्रोत-सहित, संपादित शब्द-संग्रह</li><li>उच्चारण-आधारित काफ़िया मिलान और अरूज़ी नियम</li><li>बैकअप, खोज अनुक्रमण, सुरक्षा और होस्टिंग</li></ul><div class="notice">ध्यान दें: यह एक कार्यशील फ्रंट-एंड प्रोटोटाइप है, लाइव सर्वर पर प्रकाशित वेबसाइट नहीं। अभी जोड़े गए शब्द इसी ब्राउज़र में सुरक्षित रहते हैं; अलग डिवाइस पर साझा नहीं होते।</div></div>
+</section>
+</main>
+<footer>क़ाफ़िया कोश · शायरी की ज़बान, सबकी पहुँच</footer><div class="toast" id="toast"></div>
+<script>
+const seed=[
+["मोहब्बत","mohabbat","محبت","प्रेम, प्यार","उर्दू","काफ़िया","बत"],
+["शिकायत","shikayat","شکایت","गिला, शिकायत","अरबी","काफ़िया","यत"],
+["इनायत","inayat","عنایت","कृपा, मेहरबानी","अरबी","काफ़िया","यत"],
+["हिदायत","hidayat","ہدایت","मार्गदर्शन","अरबी","काफ़िया","यत"],
+["रिवायत","riwayat","روایت","परंपरा","अरबी","काफ़िया","यत"],
+["नज़ाकत","nazakat","نزاکت","कोमलता, नफ़ासत","अरबी","काफ़िया","कत"],
+["रात","raat","رات","रात्रि","हिंदुस्तानी","काफ़िया","ात"],
+["बात","baat","بات","कथन, संवाद","हिंदुस्तानी","काफ़िया","ात"],
+["जज़्बात","jazbaat","جذبات","भावनाएँ","अरबी","काफ़िया","ात"],
+["बरसात","barsaat","برسات","वर्षा का मौसम","हिंदुस्तानी","काफ़िया","ात"],
+["प्यार","pyaar","پیار","प्रेम","हिंदुस्तानी","काफ़िया","ार"],
+["करार","qaraar","قرار","सुकून, ठहराव","अरबी","काफ़िया","ार"],
+["इज़हार","izhaar","اظہار","अभिव्यक्ति","अरबी","काफ़िया","ार"],
+["बहार","bahaar","بہار","वसंत, रौनक","फ़ारसी","काफ़िया","ार"],
+["ख़ुमार","khumaar","خمار","मस्ती का असर","अरबी","काफ़िया","ार"],
+["ख़ुशी","khushi","خوشی","आनंद","फ़ारसी","सामान्य","शी"],
+["ज़िंदगी","zindagi","زندگی","जीवन","फ़ारसी","सामान्य","गी"],
+["आसमान","aasmaan","آسمان","गगन","फ़ारसी","काफ़िया","ान"],
+["अरमान","armaan","ارمان","इच्छा, अभिलाषा","फ़ारसी","काफ़िया","ान"],
+["मेहरबान","mehrbaan","مہربان","दयालु","फ़ारसी","काफ़िया","ान"],
+["निगाह","nigah","نگاہ","नज़र, दृष्टि","फ़ारसी","काफ़िया","ाह"],
+["पनाह","panah","پناہ","आश्रय","फ़ारसी","काफ़िया","ाह"],
+["गुनाह","gunaah","گناہ","अपराध","फ़ारसी","काफ़िया","ाह"],
+["वफ़ा","wafa","وفا","निष्ठा, निबाह","अरबी","काफ़िया","फ़ा"],
+["दुआ","dua","دعا","प्रार्थना","अरबी","काफ़िया","आ"],
+["सदा","sada","صدا","आवाज़, हमेशा","अरबी","काफ़िया","दा"],
+["अदा","ada","ادا","अंदाज़, शैली","अरबी","काफ़िया","दा"],
+["जहाँ","jahan","جہاں","दुनिया, संसार","फ़ारसी","काफ़िया","हाँ"],
+["कारवाँ","karwan","کارواں","यात्रियों का समूह","फ़ारसी","सामान्य","वाँ"]
+].map((a,i)=>({id:i+1,d:a[0],r:a[1],u:a[2],m:a[3],l:a[4],k:a[5],e:a[6]}));
+const KEY="qafiyaKoshWordsV2",FAV="qafiyaKoshFavV2",NOTES="qafiyaKoshNotesV2";
+let words=load(KEY,seed),favs=load(FAV,[]),notes=load(NOTES,[]),script="all";
+function load(k,def){try{let x=JSON.parse(localStorage.getItem(k));return x??def}catch{return def}}
+function persist(){localStorage.setItem(KEY,JSON.stringify(words));localStorage.setItem(FAV,JSON.stringify(favs));localStorage.setItem(NOTES,JSON.stringify(notes))}
+function toast(s){let t=document.getElementById("toast");t.textContent=s;t.style.display="block";setTimeout(()=>t.style.display="none",2200)}
+function norm(s){return String(s||"").toLowerCase().normalize("NFC").replace(/[़ًٌٍَُِّْٰـ]/g,"").replace(/[^\p{L}\p{N}]/gu,"")}
+function showView(v){document.querySelectorAll(".view").forEach(x=>x.classList.toggle("active",x.id===v));document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x.dataset.view===v));if(v==="saved")renderSaved();if(v==="admin")renderAdmin()}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>showView(b.dataset.view));
+function card(w){let el=document.createElement("article");el.className="word";let fav=favs.includes(w.id);el.innerHTML=`<button class="mini" title="पसंदीदा">${fav?"♥":"♡"}</button><div class="dev">${esc(w.d)}</div><div class="roman">${esc(w.r)}</div><div class="urdu">${esc(w.u)}</div><div class="meaning">${esc(w.m||"")}</div><div class="meta"><span class="tag">${esc(w.l)}</span><span class="tag">${esc(w.k)}</span></div>`;el.querySelector(".mini").onclick=()=>{favs=fav?[...favs.filter(x=>x!==w.id)]:[...favs,w.id];persist();renderSearch();renderSaved();renderAdmin()};return el}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderSearch(){let q=norm(document.getElementById("q").value),k=document.getElementById("kind").value,l=document.getElementById("lang").value;let list=words.filter(w=>(!q||[w.d,w.r,w.u,w.m].some(x=>norm(x).includes(q))||norm(w.e).endsWith(q))&&(k==="all"||w.k===k)&&(l==="all"||w.l===l));if(document.getElementById("sort").value==="az")list.sort((a,b)=>a.d.localeCompare(b.d,"hi"));if(q&&list.length){let exact=list.filter(w=>[w.d,w.r,w.u].some(x=>norm(x)===q));if(exact.length){let groups=exact.map(x=>x.e);list.sort((a,b)=>(groups.includes(b.e)?1:0)-(groups.includes(a.e)?1:0))}}
+document.getElementById("heading").textContent=q?"खोज के नतीजे":"लोकप्रिय शब्द";document.getElementById("total").textContent=list.length+" शब्द";let box=document.getElementById("wordCards");box.innerHTML="";if(!list.length){box.innerHTML='<div class="empty">कोई शब्द नहीं मिला। दूसरा शब्द या वर्तनी आज़माएँ।</div>';return}list.forEach(w=>box.appendChild(card(w)))}
+document.getElementById("go").onclick=renderSearch;document.getElementById("q").oninput=renderSearch;["kind","lang","sort"].forEach(id=>document.getElementById(id).onchange=renderSearch);document.getElementById("q").onkeydown=e=>{if(e.key==="Enter")renderSearch()};
+document.querySelectorAll("[data-script]").forEach(b=>b.onclick=()=>{script=b.dataset.script;document.querySelectorAll("[data-script]").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".word").forEach(x=>{x.querySelector(".dev").style.display=script==="roman"||script==="urdu"?"none":"";x.querySelector(".roman").style.display=script==="dev"||script==="urdu"?"none":"";x.querySelector(".urdu").style.display=script==="dev"||script==="roman"?"none":""})});
+function renderSaved(){let box=document.getElementById("savedCards");box.innerHTML="";let list=words.filter(w=>favs.includes(w.id));if(!list.length)box.innerHTML='<div class="empty">अभी कोई पसंदीदा शब्द नहीं। शब्द कार्ड पर ♡ दबाकर सहेजें।</div>';else list.forEach(w=>box.appendChild(card(w)))}
+function resetForm(){["editId","wd","wr","wu","we","wm"].forEach(id=>document.getElementById(id).value="");document.getElementById("formTitle").textContent="नया शब्द जोड़ें";document.getElementById("saveWord").textContent="शब्द सहेजें"}
+document.getElementById("resetForm").onclick=resetForm;
+document.getElementById("saveWord").onclick=()=>{let d=wd.value.trim(),r=wr.value.trim(),u=wu.value.trim();if(!d||!r||!u){toast("तीनों लिपियों में शब्द भरें।");return}let id=editId.value?Number(editId.value):Math.max(0,...words.map(x=>x.id))+1;let obj={id,d,r,u,m:wm.value.trim(),l:wl.value,k:wk.value,e:we.value.trim()||norm(d).slice(-2)};let ix=words.findIndex(x=>x.id===id);if(ix>=0)words[ix]=obj;else words.push(obj);persist();resetForm();renderAdmin();renderSearch();toast(ix>=0?"शब्द अपडेट हुआ":"नया शब्द जोड़ा गया")};
+function renderAdmin(){statWords.textContent=words.length;statFav.textContent=favs.length;adminCount.textContent=words.length+" रिकॉर्ड";adminRows.innerHTML="";words.forEach(w=>{let tr=document.createElement("tr");tr.innerHTML=`<td>${esc(w.d)}</td><td>${esc(w.r)}</td><td><button class="ghost" data-edit="${w.id}">संपादित</button><button class="ghost" data-del="${w.id}">हटाएँ</button></td>`;adminRows.appendChild(tr)});adminRows.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>{let w=words.find(x=>x.id===+b.dataset.edit);editId.value=w.id;wd.value=w.d;wr.value=w.r;wu.value=w.u;wm.value=w.m;we.value=w.e;wl.value=w.l;wk.value=w.k;formTitle.textContent="शब्द संपादित करें";saveWord.textContent="बदलाव सहेजें";window.scrollTo({top:0,behavior:"smooth"})});adminRows.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{if(confirm("क्या यह शब्द हटाना चाहते हैं?")){let id=+b.dataset.del;words=words.filter(w=>w.id!==id);favs=favs.filter(x=>x!==id);persist();renderAdmin();renderSearch();toast("शब्द हटाया गया")}})}
+document.getElementById("export").onclick=()=>{let blob=new Blob([JSON.stringify(words,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="qafiya-kosh-backup.json";a.click();URL.revokeObjectURL(url);toast("बैकअप तैयार")};
+document.getElementById("importFile").onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let data=JSON.parse(await f.text());if(!Array.isArray(data)||data.some(x=>!x.d||!x.r||!x.u))throw Error();words=data.map((w,i)=>({...w,id:Number(w.id)||i+1}));persist();renderAdmin();renderSearch();toast("डेटा आयात हुआ")}catch{toast("फ़ाइल सही JSON शब्द-सूची नहीं है")}e.target.value=""};
+document.getElementById("resetData").onclick=()=>{if(confirm("नमूना शब्द-सूची वापस लाएँ? आपके जोड़े शब्द हट जाएँगे।")){words=seed.map(x=>({...x}));persist();renderAdmin();renderSearch();toast("नमूना डेटा रीसेट हुआ")}};
+document.getElementById("makeNote").onclick=()=>{let rad=radif.value.trim(),baseword=base.value.trim(),cp=couplet.value.trim();if(!rad&&!baseword&&!cp){toast("पहले कोई नोट लिखें");return}notes.unshift({rad,baseword,cp,date:new Date().toLocaleDateString("hi-IN")});localStorage.setItem(NOTES,JSON.stringify(notes));renderNotes();radif.value=base.value=couplet.value="";toast("नोटबुक में सहेजा गया")};
+function renderNotes(){noteList.innerHTML=notes.length?notes.map(n=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${esc(n.baseword||"काफ़िया नोट")}</b> · रदीफ़: ${esc(n.rad||"—")}<div>${esc(n.cp||"")}</div><small>${esc(n.date)}</small></div>`).join(""):"अभी कोई नोट नहीं।"}
+renderSearch();renderAdmin();renderNotes();
+</script>
+</body></html>
